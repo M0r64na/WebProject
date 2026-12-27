@@ -1,6 +1,8 @@
 -- Споделена схема за системата за групово закупуване на билети (single-tenant).
 -- Таблиците тук се ползват от всички модули (Човек 1, 2, 3).
 
+SET NAMES utf8mb4;
+
 CREATE DATABASE IF NOT EXISTS billetgroup CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE billetgroup;
 
